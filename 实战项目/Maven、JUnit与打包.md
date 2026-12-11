@@ -135,7 +135,7 @@ class CalculatorTest {
 }
 ```
 
-### 1、前置与清理
+### 6.1 前置与清理
 
 ```java
 class DbTest {
@@ -153,7 +153,7 @@ class DbTest {
 }
 ```
 
-### 2、参数化测试
+### 6.2 参数化测试
 
 ```java
 import org.junit.jupiter.params.ParameterizedTest;
@@ -168,7 +168,7 @@ void add(int a, int b, int expected) {
 
 需要额外引入 `junit-jupiter-params`，`junit-jupiter` 聚合依赖里已经包含。
 
-### 3、测试命名
+### 6.3 测试命名
 
 方法名直接写清楚场景和预期：
 
@@ -183,7 +183,7 @@ void withdraw_whenBalanceInsufficient_throws() { ... }
 
 普通 jar 默认不含依赖，直接 `java -jar` 会报 `NoClassDefFoundError`。
 
-### 1、可执行 fat jar
+### 7.1 可执行 fat jar
 
 用 `maven-shade-plugin` 把依赖一起打进去，并指定入口类：
 
@@ -213,7 +213,7 @@ mvn clean package
 java -jar target/demo-1.0.0.jar
 ```
 
-### 2、Spring Boot 项目
+### 7.2 Spring Boot 项目
 
 用 `spring-boot-maven-plugin` 的 `repackage`，产出的 jar 自带内嵌容器，同样是 `java -jar` 运行。
 
