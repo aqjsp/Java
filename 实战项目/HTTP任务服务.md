@@ -2,7 +2,7 @@
 
 目标不是再写一个 Spring 教程。JDK 21 的 `jdk.httpserver` 里有 `com.sun.net.httpserver.HttpServer`：绑定端口、按 URI 前缀挂 `HttpHandler`、用 `Executor` 管线程。文档写明：找不到 handler 就 404；不设 executor 就用默认实现。
 
-**代码在 [`src/com/aqjszz/tasks/`](../src/com/aqjszz/tasks/)，按 Java 21 写。下面讲设计，不维护第二份会漂的代码墙。**
+**代码在 `src/com/aqjszz/tasks/`，按 Java 21 写。下面讲设计，不维护第二份会漂的代码墙。**
 
 ```bash
 javac --release 21 -d out src/com/aqjszz/tasks/*.java
